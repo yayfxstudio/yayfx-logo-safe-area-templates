@@ -45,4 +45,4 @@ Use square pixels. For a centered 1080×1922 source, trim one row from each end 
 
 [MIT](./LICENSE). Contributions are welcome via the [guide](./CONTRIBUTING.md).
 
-Made by [YayFX](https://yayfx.com/), which turns flat PNG or SVG logos into five-second 1080p 3D reveals with sound in native 16:9, 9:16 and 1:1 formats.
+Made by [YayFX](https://yayfx.com/), featuring a free browser [3D GIF maker](https://yayfx.com/3d-gif-maker/) and AI logo animations with custom sound at up to 1080p in native 16:9, 9:16 and 1:1 formats (from $4.99 for 2 films, no subscription).
